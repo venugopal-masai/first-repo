@@ -1,2 +1,2 @@
-for i in range(0,11):
-    print("number", i)
+for num in range(0,11):
+    print("number", num)
